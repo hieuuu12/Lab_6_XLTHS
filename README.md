@@ -21,13 +21,3 @@ Mỗi thư mục gồm file code và các hình mô phỏng do code tạo ra.
 | `Lab 6_BT4_11` | `BT4_11.sce` | Tìm tín hiệu từ phần thực và phần ảo của phổ |
 
 Exercise 1 và Exercise 2 là phần giải lý thuyết, trình bày trong báo cáo.
-
-## Cách chạy
-
-Dùng Scilab 2026.1.0. Chuyển thư mục làm việc của Scilab vào thư mục của bài rồi chạy file `.sce`, ví dụ:
-
-```
-exec("Ex3.sce", -1)
-```
-
-Hình mô phỏng được lưu (ghi đè) ngay trong thư mục đó.
